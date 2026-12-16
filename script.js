@@ -1,1 +1,1 @@
-console.log('Github Actions
+console.log('Github Actions');
