@@ -11,4 +11,7 @@ jobs:
               run: test -f index.html
               
             - name: Validate js file
-              run: test -f script.js  
+              run: test -f script.js
+
+            - name: Validate script code
+              run: node --check script.js  
